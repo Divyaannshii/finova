@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FINOVA | Smart Finance, Smarter Decisions</title>
+<meta name="description" content="FINOVA is a student-friendly financial literacy platform covering budgeting, digital payments, savings and financial safety.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#0a1020;color:#f4f6ff;line-height:1.7}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #27334b}
+.logo{font-size:25px;font-weight:800;color:#72d8ff;letter-spacing:2px}
+nav a{color:#c7d2e8;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{padding:95px 9%;background:radial-gradient(ellipse at 80% 20%,#293a79,#0a1020 65%)}
+.tag{color:#79dfff;letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.12;margin:20px 0}
+h1 span{color:#72d8ff}
+.hero p{max-width:650px;color:#bdc9df;font-size:17px}
+.btn{display:inline-block;margin-top:25px;padding:12px 22px;background:#5579ff;color:white;text-decoration:none;border-radius:8px;border:0;cursor:pointer}
+section{padding:65px 9%}
+h2{font-size:30px;margin-bottom:12px}
+.sub{color:#a8b6d0;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{background:#141f35;border:1px solid #2b3b5c;border-radius:15px;padding:24px}
+.card h3{color:#78dfff;margin-bottom:10px}
+.card p{color:#bdc9df;font-size:14px}
+.icon{font-size:28px;margin-bottom:12px}
+.calculator{background:#141f35;border:1px solid #344568;padding:25px;border-radius:15px;max-width:550px}
+input{width:100%;padding:12px;margin:8px 0 15px;background:#0a1020;border:1px solid #465675;color:white;border-radius:7px}
+label{color:#d6e1f3}
+#result{margin-top:18px;color:#79dfff;font-weight:bold}
+.faq{padding:18px 0;border-bottom:1px solid #34415c}
+.faq h3{color:#79dfff;font-size:17px}
+.faq p{color:#bdc9df;margin-top:7px}
+.highlight{background:#15233c;border-left:4px solid #72d8ff;padding:22px;border-radius:8px;color:#d5e0f3}
+footer{text-align:center;padding:30px;border-top:1px solid #293650;color:#91a2bf}
+@media(max-width:650px){header{flex-direction:column;gap:12px}nav a{margin:0 6px;font-size:12px}.hero{padding:65px 7%}section{padding:48px 7%}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">FINOVA.</div>
+<nav>
+<a href="#about">About</a>
+<a href="#budget">Budget</a>
+<a href="#payments">Payments</a>
+<a href="#safety">Safety</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="tag">FINANCIAL LITERACY FOR THE NEXT GENERATION</div>
+<h1>Smart Finance.<br><span>Smarter Decisions.</span></h1>
+<p>Understand your money, make informed financial decisions and build responsible digital payment habits with FINOVA, your student-friendly financial literacy platform.</p>
+<a class="btn" href="#about">Explore FINOVA →</a>
+</div>
+
+<section id="about">
+<h2>Welcome to FINOVA</h2>
+<p class="sub">Making financial knowledge simple, practical and accessible.</p>
+<div class="grid">
+<div class="card"><div class="icon">📊</div><h3>Money Management</h3><p>Understand income, expenses, savings and responsible spending.</p></div>
+<div class="card"><div class="icon">💳</div><h3>Digital Payments</h3><p>Learn about UPI, online transactions and secure payment practices.</p></div>
+<div class="card"><div class="icon">🛡️</div><h3>Financial Safety</h3><p>Recognize suspicious links, fake payment messages and common financial scams.</p></div>
+</div>
+</section>
+
+<section id="budget">
+<h2>Smart Budget Planner</h2>
+<p class="sub">Try this simple calculator to understand your monthly budget.</p>
+<div class="calculator">
+<label for="income">Monthly Income (₹)</label>
+<input id="income" type="number" min="0" placeholder="Enter monthly income">
+<label for="expenses">Monthly Expenses (₹)</label>
+<input id="expenses" type="number" min="0" placeholder="Enter monthly expenses">
+<button class="btn" onclick="calculate()">Calculate Budget</button>
+<div id="result" aria-live="polite">Your result will appear here.</div>
+</div>
+</section>
+
+<section id="payments">
+<h2>Understanding Digital Payments</h2>
+<p class="sub">Digital payments make transactions convenient, but awareness is important.</p>
+<div class="grid">
+<div class="card"><h3>UPI Payments</h3><p>UPI enables instant bank-to-bank transfers through supported payment applications.</p></div>
+<div class="card"><h3>Payment Safety</h3><p>Never share your UPI PIN or OTP. Verify the receiver before approving a payment.</p></div>
+<div class="card"><h3>Transaction Awareness</h3><p>Check payment notifications and transaction history to identify unexpected activity.</p></div>
+</div>
+</section>
+
+<section id="safety">
+<h2>Protect Your Money Online</h2>
+<p class="sub">Recognize common financial risks and practise safer digital habits.</p>
+<div class="grid">
+<div class="card"><h3>Phishing</h3><p>Fraudulent messages or websites may attempt to collect personal or banking information.</p></div>
+<div class="card"><h3>Fake Payment Messages</h3><p>Do not trust a payment screenshot alone. Verify the transaction in your bank or payment app.</p></div>
+<div class="card"><h3>OTP Scams</h3><p>Never disclose OTPs, passwords or PINs to anyone, even if they claim to be support staff.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Financial Knowledge Hub</h2>
+<p class="sub">Some useful concepts every student should understand.</p>
+<div class="grid">
+<div class="card"><h3>Budgeting</h3><p>Planning how money will be used over a particular period.</p></div>
+<div class="card"><h3>Emergency Savings</h3><p>Money kept aside for unexpected expenses.</p></div>
+<div class="card"><h3>Financial Literacy</h3><p>The ability to understand and make informed decisions about money.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>What is financial literacy?</h3><p>It is the knowledge and skills needed to manage money and make informed financial decisions.</p></div>
+<div class="faq"><h3>What is UPI?</h3><p>Unified Payments Interface is a system that supports instant digital bank transfers.</p></div>
+<div class="faq"><h3>How can I avoid online payment scams?</h3><p>Verify payment requests, avoid suspicious links and never share your PIN or OTP.</p></div>
+</section>
+
+<section>
+<div class="highlight">
+<h2>Make Every Financial Decision Count.</h2>
+<p>Learn, plan and stay aware. A better financial future starts with informed decisions.</p>
+</div>
+</section>
+
+<footer>
+FINOVA | Smart Finance. Smarter Decisions.<br>
+Educational project for Digital, Data & AI Literacy
+</footer>
+
+<script>
+function calculate(){
+const income=Number(document.getElementById('income').value);
+const expenses=Number(document.getElementById('expenses').value);
+const result=document.getElementById('result');
+if(document.getElementById('income').value==="" ||
+document.getElementById('expenses').value==="" ||
+income<0 || expenses<0){
+result.textContent="Please enter valid non-negative amounts.";
+return;
+}
+const balance=income-expenses;
+result.textContent=balance>=0
+?"Remaining balance: ₹"+balance.toLocaleString("en-IN")
+:"Expenses exceed income by: ₹"+Math.abs(balance).toLocaleString("en-IN");
+}
+</script>
+</body>
+</html>
